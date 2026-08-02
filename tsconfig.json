@@ -1,0 +1,7 @@
+{
+    "extends": "@tsconfig/node20/tsconfig.json",
+    "compilerOptions": {
+        "outDir": "./dist", // All compiled JS files will be output to the dist folder
+        "rootDir": "./src", // All TS files will live in the src folder
+    },
+}
